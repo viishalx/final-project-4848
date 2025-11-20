@@ -1,0 +1,7 @@
+{
+  "name": "Aspass Connect",
+  "description": "A real-time opportunity radar enabling communities in Tier 2 & 3 towns to discover verified nearby jobs and services extracted from unstructured chat data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
